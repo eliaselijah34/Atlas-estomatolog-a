@@ -1,0 +1,8 @@
+COMO OBTENER EL APK (sin instalar nada)
+1. Crea un repositorio en github.com y sube TODO el contenido de esta carpeta (incluida .github).
+2. Pestana "Actions" -> "Build APK" -> espera ~3 min.
+3. Abre la ejecucion terminada -> "Artifacts" -> descarga AtlasOdonto-apk (contiene app-debug.apk).
+4. Pasa el APK al telefono e instalalo (permite "origenes desconocidos").
+
+Con Android Studio: abre esta carpeta y pulsa Build > Build APK(s).
+La app carga index.html desde los assets: funciona 100% sin internet.
